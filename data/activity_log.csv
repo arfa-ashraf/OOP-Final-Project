@@ -1,0 +1,30 @@
+ARFA ASHRAF,Register,Student
+ARFA ASHRAF,Enroll,OOP 
+NAJIULLAH ASHRAF,Register,Student
+SUMAIYA ZAHID,Register,Teacher
+SUMAIYA ZAHID,UploadMaterial,OOP ASSIGNMENT
+SUMAIYA ZAHID,AddGrade,CS1006
+SUMAIYA ZAHID,AddGrade,CS1006
+Admin,RejectCourse,C002
+Admin,RemoveUser,TCH_001
+Admin,RemoveUser,STU_001
+Admin,BanUser,STU_001
+Admin,ResetPassword,arfakhan@gmail.com
+Admin,ActivateSubscription,pro
+ARFA ASHRAF,Register,Student
+MUHAMMAD OWAIS,Register,Teacher
+MUHAMMAD OWAIS,AddGrade,CS1009
+Admin,RemoveUser,25k-0632
+Admin,BanUser,25k-0632
+Admin,ActivateUser,25k-0632
+Admin,ResetPassword,arfaashraf@gmail.com
+Admin,ActivateSubscription,pro
+ARFA ASHRAF,Register,Student
+MUHAMMAD OWAIS,Register,Teacher
+MUHAMMAD OWAIS,AddGrade,CS1006
+Admin,BanUser,25k-0632
+Admin,ActivateUser,25k-0632
+Admin,RemoveUser,25k-0632
+Admin,ResetPassword,arfaashraf@gmail.com
+Admin,ActivateSubscription,pro
+ARFA KHAN,Register,Student
