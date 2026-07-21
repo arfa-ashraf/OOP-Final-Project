@@ -1,1 +1,4 @@
 raygui.h linguist -vendored
+raygui.h linguist-vendored =true
+raylib.h linguist-vendored=true
+.h linguist- language =C++
